@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>📁 Categories</h2>
+
+        <div class="add-category">
+            <input type="text" id="categoryInput" placeholder="New Category">
+            <button onclick="addCategory()">Add</button>
+        </div>
+
+        <ul id="categoryList"></ul>
+    </aside>
+
+    <main class="content">
+
+        <h1>📝 Notes Manager</h1>
+
+        <input type="text" id="title" placeholder="Note Title">
+
+        <input type="text" id="tags" placeholder="Tags (comma separated)">
+
+        <div class="toolbar">
+            <button onclick="formatText('bold')"><b>B</b></button>
+            <button onclick="formatText('italic')"><i>I</i></button>
+            <button onclick="formatText('underline')"><u>U</u></button>
+        </div>
+
+        <div id="editor" contenteditable="true"></div>
+
+        <button class="save-btn" onclick="saveNote()">Save Note</button>
+
+        <h2>Saved Notes</h2>
+
+        <div id="notesContainer"></div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
